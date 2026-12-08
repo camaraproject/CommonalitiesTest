@@ -2,6 +2,6 @@ sources:
 - repository: Commonalities
   release: r4.5
   files:
-    CAMARA_common.yaml: c0ff7244c5a6544c76b5df20f8e46a64d15fcf77
-    CAMARA_event_common.yaml: 591fe4026184625b7baa51eaa9f49cdd846fc97c
-    info-description-templates.yaml: d41932985b2a1718766e193bee0600b65385595f
+    CAMARA_common.yaml: d2201cbccdb1bcc589ccd758aea11617aa0f737c
+    CAMARA_event_common.yaml: c57067f67f7aed46e02a972bfbd22f68a132619a
+    info-description-templates.yaml: 299fcb7b9357b4de0478c2bcb637359b600ba986
